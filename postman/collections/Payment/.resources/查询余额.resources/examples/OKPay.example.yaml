@@ -1,0 +1,13 @@
+$kind: http-example
+request:
+  url: "{{host}}/api/php/Payment/testQueryBalance?paymentSupplier=OKPay"
+  method: GET
+  queryParams:
+    paymentSupplier: OKPay
+response:
+  statusCode: 200
+  statusText: OK
+  body:
+    type: json
+    content: ""
+order: 1773296432286

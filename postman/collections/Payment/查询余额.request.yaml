@@ -1,0 +1,9 @@
+$kind: http-request
+name: 查询余额
+url: "{{host}}/api/php/Payment/testQueryBalance?paymentSupplier=OKPay"
+method: GET
+queryParams:
+  - key: paymentSupplier
+    value: OKPay
+order: 1773296277975
+examples: ./.resources/查询余额.resources/examples
